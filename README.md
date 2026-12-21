@@ -1,4 +1,4 @@
-# zaman-serileri
+# Time Series Forecasting
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Eleven years of monthly airline passengers, then a forecast for the twelfth: 6.7 percent average miss, 11 of 12 months inside the band" width="100%">
@@ -34,7 +34,7 @@ It also warned that the chosen model left a pattern in its errors and should be 
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/zaman-serileri")
+remotes::install_github("FlyerFukas/time-series-forecasting")
 
 library(zamanserileri)
 y <- log(window(AirPassengers, end = c(1959, 12)))
@@ -60,7 +60,7 @@ It needs only `jsonlite`, `nortest` and `lmtest`. Python projects can call it th
 
 295 automated checks. Results are compared with R's own `arima`, `acf` and `HoltWinters`, and with the `tseries`, `urca`, `forecast` and `nlme` packages. Worked examples are recomputed by hand, and simulations check the tests behave as they should.
 
-Related: [regresyon-analizi](https://github.com/FlyerFukas/regresyon-analizi) for regression, [dogrusal-programlama](https://github.com/FlyerFukas/dogrusal-programlama) for planning decisions.
+Related: [regression-analysis](https://github.com/FlyerFukas/regression-analysis) for regression, [linear-programming](https://github.com/FlyerFukas/linear-programming) for planning decisions.
 
 ## Licence
 

@@ -32,7 +32,7 @@ varsayımlar** (bozulursa önerilen alternatif) ve Türkçe yorum. Eksik değer 
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/zaman-serileri")
+remotes::install_github("FlyerFukas/time-series-forecasting")
 ```
 
 Bağımlılık: R >= 4.1, `jsonlite`, `nortest`, `lmtest`. Bağımsız kıyas testleri için `tseries`, `urca`, `forecast`,
