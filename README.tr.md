@@ -1,5 +1,9 @@
 # zamanserileri: Zaman Serileri Analizi
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="On bir yıllık aylık yolcu sayısı ve on ikinci yılın tahmini: ortalama sapma yüzde 6,7, 12 ayın 11'i aralıkta" width="100%">
+</p>
+
 [English](README.md)
 
 Test edilmiş, Türkçe yorum veren bir zaman serisi R paketi; regresyon bölümü Montgomery, Peck ve Vining (2012) 14. bölüme dayanır. Bir seri için şu soruları cevaplar: durağan mı, trent ve mevsim var mı, nasıl ayrıştırılır, hangi
