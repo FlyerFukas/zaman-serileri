@@ -1,0 +1,23 @@
+Package: zamanserileri
+Type: Package
+Title: Zaman Serileri Analizi: Durağanlık, Ayrıştırma, Üstel Düzleştirme, Box-Jenkins ve Otokorelasyonlu Regresyon
+Version: 0.1.0
+Authors@R: person("Furkan", "Akduman", role = c("aut", "cre"),
+    email = "250136320+FlyerFukas@users.noreply.github.com")
+Description: Zaman serisi yöntemlerinin test edilmiş
+    uygulaması: gecikme ve fark işlemleri, ACF / PACF (Bartlett, Quenouille),
+    Ljung-Box ve Box-Pierce, Jarque-Bera ve normallik testleri, Dickey-Fuller /
+    ADF (MacKinnon kritik değerleri) ve KPSS, deterministik trent ve mevsim
+    kuklaları, hareketli ortalamalar, klasik ayrıştırma, basit / Brown / Holt /
+    Winters üstel düzleştirme, ARIMA kurma, kök denetimi, teorik ACF ve
+    Box-Jenkins akışı. Montgomery, Peck ve Vining (2012) 14. bölümünden
+    Durbin-Watson, Cochrane-Orcutt, AR(1) hatalı regresyon ve öngörüsü. Her
+    hesap Türkçe yorumlu, varsayım denetimli bir "sonuc" nesnesi döndürür;
+    Python projeleri için JSON köprüsü (inst/cli.R) vardır.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: stats, utils, jsonlite, nortest, lmtest
+Suggests: testthat (>= 3.0.0), tseries, urca, forecast, nlme
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

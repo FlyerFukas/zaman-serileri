@@ -1,0 +1,27 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+*.tar.gz
+
+# Editör / IDE / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.pdf
+*.pptx
+*.docx
+*.png
+*.jpg
+*.jpeg
+_hazir/
+# Depoya ait gerçek bir görsel gerekirse yalnız buraya konur:
+!dokuman/gorsel/*.png
+
+# Yerel çıktılar
+cikti/
+gecici/
